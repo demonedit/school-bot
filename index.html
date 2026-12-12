@@ -1,1 +1,128 @@
-
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4f8f2"><title>ریاضی‌یار | بازی و یادگیری</title>
+<style>
+:root{--green:#176b4b;--deep:#124b37;--mint:#e8f3e9;--ink:#20352a;--muted:#75847a;--paper:#f4f8f2}*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none;user-select:none;-webkit-user-select:none}html,body,button{outline:none}button:focus,button:focus-visible{outline:none!important;box-shadow:none}button{-webkit-appearance:none;appearance:none}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 15% 5%,#e2f1e4 0,transparent 36%),radial-gradient(ellipse at 90% 80%,#eaf1dc 0,transparent 34%),var(--paper);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.9;min-height:100vh}button{font:inherit;border:0;cursor:pointer;border-radius:14px;padding:12px 18px;transition:transform .35s cubic-bezier(.2,.8,.2,1),background .35s,box-shadow .35s}button:active{transform:scale(.96)}.top{max-width:880px;margin:auto;padding:20px 20px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:900;color:var(--green);font-size:17px;letter-spacing:-.4px}.dots{background:#fff;color:var(--green);font-size:25px;width:46px;height:46px;padding:0;box-shadow:0 5px 20px #173d2510}.menu{position:absolute;z-index:5;left:max(20px,calc((100vw - 840px)/2));top:75px;width:190px;background:#fff;border:1px solid #e6eee6;border-radius:18px;padding:9px;box-shadow:0 18px 50px #173d2520;opacity:0;transform:translateY(-8px) scale(.98);pointer-events:none;transition:opacity .35s,transform .45s cubic-bezier(.2,.8,.2,1)}.menu.open{opacity:1;transform:none;pointer-events:auto}.menu button{display:block;width:100%;text-align:right;background:transparent;color:var(--ink);padding:10px 12px}.menu button:hover{background:var(--mint)}main{max-width:880px;margin:0 auto;padding:24px 20px 70px}.hero{text-align:center;padding:clamp(35px,8vw,78px) 18px 45px;animation:enter 1.1s cubic-bezier(.2,.8,.2,1) both}.orb{width:76px;height:76px;margin:0 auto 22px;border-radius:25px;background:linear-gradient(145deg,#d9edcf,#a9d7b6);display:grid;place-items:center;color:var(--green);font-size:30px;box-shadow:0 14px 40px #176b4b20;transform:rotate(-7deg)}h1{font-size:clamp(27px,6vw,43px);line-height:1.5;margin:0;color:var(--deep);letter-spacing:-1.3px}.hero p{color:var(--muted);margin:8px 0 25px}.primary{background:var(--green);color:white;box-shadow:0 9px 24px #176b4b28}.primary:hover{background:var(--deep);transform:translateY(-3px);box-shadow:0 13px 28px #176b4b30}.games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin:18px auto 0;max-width:700px}.game{background:#fff;border:1px solid #e7eee6;border-radius:21px;padding:21px;text-align:right;min-height:145px;box-shadow:0 7px 25px #193b2108;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s,border-color .5s;animation:enter .9s both}.game:hover{transform:translateY(-6px);box-shadow:0 18px 35px #193b2113;border-color:#c9dfce}.game .symbol{font-size:22px;color:var(--green);display:block;margin-bottom:9px}.game strong{display:block;font-size:16px}.game small{color:var(--muted);font-size:12px}.section-title{text-align:center;color:var(--muted);font-size:13px;margin:15px 0 12px}.foot{text-align:center;color:#9aa79d;font-size:12px;margin-top:45px}.overlay{position:fixed;inset:0;background:#10251c70;backdrop-filter:blur(8px);z-index:10;display:flex;align-items:center;justify-content:center;padding:16px;opacity:0;pointer-events:none;transition:opacity .4s ease}.overlay.show{opacity:1;pointer-events:auto}.dialog{width:min(100%,480px);max-height:88vh;overflow:auto;background:#fbfdf9;border-radius:25px;padding:23px;box-shadow:0 25px 80px #10251c35;transform:translateY(18px) scale(.97);transition:transform .55s cubic-bezier(.2,.8,.2,1)}.overlay.show .dialog{transform:none}.dialog-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:15px}.dialog h2{margin:0;color:var(--deep);font-size:21px}.close{background:#edf4ed;color:var(--green);width:40px;height:40px;padding:0;font-size:22px}.muted{color:var(--muted);font-size:13px}.playbox{background:#fff;border:1px solid #e7eee6;border-radius:18px;padding:18px;margin:12px 0;text-align:center}.question{font-size:25px;font-weight:900;color:var(--deep);margin:12px 0}.choices{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin-top:15px}.choices button,.soft{background:var(--mint);color:var(--deep)}.choices button:hover,.soft:hover{background:#d7ead9}.feedback{min-height:30px;color:var(--green);font-weight:bold;margin:8px 0}.wide{width:100%;margin-top:10px}.stat{display:flex;justify-content:space-between;color:var(--muted);font-size:13px}.hidden{display:none!important}.lesson-list{display:grid;gap:8px}.lesson-list button{text-align:right;background:#fff;color:var(--ink);border:1px solid #e7eee6}.lesson-list button span{display:block;color:var(--muted);font-size:12px}.note{background:var(--mint);padding:13px;border-radius:14px;margin:10px 0}.fade{animation:enter .65s cubic-bezier(.2,.8,.2,1) both}@keyframes enter{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}@media(max-width:520px){.games{gap:9px}.game{padding:16px;min-height:135px}.hero{padding-top:38px}.dialog{padding:18px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style></head><body>
+<header class="top"><div class="brand">ریاضی‌یار <span style="color:#9aab9e;font-weight:400">| ششم</span></div><button class="dots" id="dots" aria-label="منو" onclick="toggleMenu()">⋯</button><div class="menu" id="menu"><button onclick="openLessons()">درس‌ها و نکته‌ها</button><button onclick="openAbout()">درباره سایت</button></div></header>
+<main><section class="hero"><div class="orb">∑</div><h1>ریاضی، این بار با بازی</h1><p>بازی کن، امتیاز بگیر و ذهنت رو قوی‌تر کن.</p><button class="primary" onclick="openGame('speed')">شروع بازی</button></section><div class="section-title">یکی رو انتخاب کن و شروع کن</div><section class="games">
+<button class="game" onclick="openGame('fractions')"><span class="symbol">½</span><strong>نبرد کسرها</strong><small>جمع، تفریق، ضرب و مقایسه کسرها</small></button>
+<button class="game" onclick="openGame('decimals')"><span class="symbol">0٫5</span><strong>عملیات اعشاری</strong><small>محاسبه و مقایسه عددهای اعشاری</small></button>
+<button class="game" onclick="openGame('percent')"><span class="symbol">٪</span><strong>تناسب و درصد</strong><small>مسئله‌های کاربردی و چندمرحله‌ای</small></button>
+<button class="game" onclick="openGame('geometry')"><span class="symbol">▱</span><strong>چالش هندسه</strong><small>مساحت، محیط، حجم و زاویه‌ها</small></button>
+<button class="game" onclick="openGame('numbers')"><span class="symbol">÷</span><strong>کارآگاه عددها</strong><small>بخش‌پذیری، عدد اول و تقریب</small></button>
+<button class="game" onclick="openGame('patterns')"><span class="symbol">⌁</span><strong>الگو و عبارت</strong><small>کشف قانون و حل مسئله‌های چندمرحله‌ای</small></button>
+</section><div class="foot">ریاضی‌یار · یادگیری با بازی</div></main>
+<div class="overlay" id="overlay" onclick="if(event.target===this)closeDialog()"><div class="dialog"><div class="dialog-head"><h2 id="dialogTitle">بازی</h2><button class="close" onclick="closeDialog()">×</button></div><div id="dialogBody"></div></div></div>
+<script>
+const $=id=>document.getElementById(id);
+// صدای کلیک کوتاه و ملایم برای همه دکمه‌ها
+let clickAudio=null;
+function playClickSound(){
+ try{
+  const AudioCtx=window.AudioContext||window.webkitAudioContext;
+  if(!AudioCtx)return;
+  if(!clickAudio)clickAudio=new AudioCtx();
+  if(clickAudio.state==='suspended')clickAudio.resume();
+  const osc=clickAudio.createOscillator();
+  const gain=clickAudio.createGain();
+  osc.type='sine';
+  osc.frequency.setValueAtTime(720,clickAudio.currentTime);
+  osc.frequency.exponentialRampToValueAtTime(460,clickAudio.currentTime+0.045);
+  gain.gain.setValueAtTime(0.0001,clickAudio.currentTime);
+  gain.gain.exponentialRampToValueAtTime(0.055,clickAudio.currentTime+0.006);
+  gain.gain.exponentialRampToValueAtTime(0.0001,clickAudio.currentTime+0.065);
+  osc.connect(gain);gain.connect(clickAudio.destination);
+  osc.start();osc.stop(clickAudio.currentTime+0.07);
+ }catch(e){}
+}
+document.addEventListener('pointerdown',e=>{
+ const button=e.target.closest('button');
+ if(button&&!button.disabled)playClickSound();
+},true);
+let gameTimer=null,gameState={};
+function toggleMenu(){$('menu').classList.toggle('open')}
+function closeMenu(){$('menu').classList.remove('open')}
+function showDialog(title,html){closeMenu();clearInterval(gameTimer);$('dialogTitle').textContent=title;$('dialogBody').innerHTML=html;$('overlay').classList.add('show')}
+function closeDialog(){$('overlay').classList.remove('show');clearInterval(gameTimer)}
+const lessonData=[
+['عددهای اعشاری','ممیزها رو زیر هم بنویس. صفرهای آخر اعشار ارزش عدد رو عوض نمی‌کنن.','۰٫۵ = ۰٫۵۰'],
+['کسرها','برای ساختن کسر مساوی، صورت و مخرج رو در یک عدد یکسان ضرب کن.','۱⁄۲ = ۲⁄۴'],
+['هندسه','مجموع زاویه‌های داخلی هر مثلث ۱۸۰ درجه است.','۵۰° + ۶۰° + ۷۰° = ۱۸۰°'],
+['اندازه‌گیری','محیط یعنی اندازه دور شکل و مساحت یعنی اندازه سطح داخل شکل.','محیط مربع = ۴ × ضلع'],
+['تناسب و درصد','در تناسب، نسبت‌های برابر داریم. برای محاسبه درصد، مقدار را در درصد ضرب و بر ۱۰۰ تقسیم کن.','۲۵٪ از ۸۰ = ۲۰']
+];
+function openLessons(){showDialog('درس‌ها و نکته‌ها','<div class="lesson-list">'+lessonData.map((x,i)=>`<button onclick="lessonNote(${i})"><b>${x[0]}</b><span>${x[1]}</span></button>`).join('')+'</div>')}
+function lessonNote(i){let x=lessonData[i];$('dialogBody').innerHTML=`<div class="note"><b>${x[0]}</b><p>${x[1]}</p><strong>${x[2]}</strong></div><button class="soft wide" onclick="openLessons()">بازگشت به درس‌ها</button>`}
+function openAbout(){showDialog('درباره ریاضی‌یار','<p>یک جای ساده برای یاد گرفتن ریاضی پایه ششم با بازی و تمرین.</p><p class="muted">سازنده: ماهور محمدی کیوانی<br>معلم: خانم وثوخ<br>پایه ششم · گیلان</p>')}
+const fa=n=>String(n).replace(/[0-9]/g,d=>'۰۱۲۳۴۵۶۷۸۹'[+d]);
+const rnd=(a,b)=>Math.floor(Math.random()*(b-a+1))+a;
+const gcd=(a,b)=>b?gcd(b,a%b):a;
+const frac=(n,d)=>`${fa(n)}⁄${fa(d)}`;
+const shuffle=a=>a.sort(()=>Math.random()-.5);
+function q(prompt,correct,wrong,explain){let opts=shuffle([String(correct),...wrong.map(String)]);return {prompt,opts,answer:String(correct),explain}}
+function makeQuestion(type){
+ if(type==='fractions'){
+  let mode=rnd(0,3),a,b,c,d;
+  if(mode===0){b=rnd(2,8);a=rnd(1,b-1);c=rnd(1,b-a);return q(`${frac(a,b)} + ${frac(c,b)} = ؟`,frac(a+c,b),[frac(a+c+1,b),frac(Math.max(1,a+c-1),b),frac(a+c,b+1)],'مخرج‌ها برابرند؛ صورت‌ها را جمع می‌کنیم و مخرج ثابت می‌ماند.')}
+  if(mode===1){b=rnd(3,9);a=rnd(2,b-1);c=rnd(1,a-1);return q(`${frac(a,b)} − ${frac(c,b)} = ؟`,frac(a-c,b),[frac(a+c,b),frac(a-c+1,b),frac(a,b-c)],'وقتی مخرج‌ها برابرند، صورت‌ها را از هم کم می‌کنیم.')}
+  if(mode===2){a=rnd(1,4);b=rnd(2,5);c=rnd(1,4);d=rnd(2,5);let n=a*c,den=b*d,g=gcd(n,den);return q(`${frac(a,b)} × ${frac(c,d)} = ؟`,frac(n/g,den/g),[frac(a+c,b+d),frac(n,den+1),frac(a*d,b*c)],'صورت‌ها را در هم و مخرج‌ها را در هم ضرب می‌کنیم، سپس ساده می‌کنیم.')}
+  a=rnd(1,4);b=rnd(2,5);c=rnd(1,4);d=rnd(2,5);let n=a*d,den=b*c,g=gcd(n,den);return q(`${frac(a,b)} ÷ ${frac(c,d)} = ؟`,frac(n/g,den/g),[frac(a*c,b*d),frac(a*d,b*d),frac(c*b,d*a)],'برای تقسیم کسرها، کسر دوم را معکوس می‌کنیم و ضرب می‌کنیم.')
+ }
+ if(type==='decimals'){
+  let a=rnd(11,95)/10,b=rnd(1,45)/10,mode=rnd(0,3),v,txt,ex;
+  if(mode===0){v=+(a+b).toFixed(1);txt=`${fa(a.toFixed(1))} + ${fa(b.toFixed(1))}`;ex='ممیزها را زیر هم قرار بده و جمع کن.'}
+  if(mode===1){let hi=Math.max(a,b),lo=Math.min(a,b);v=+(hi-lo).toFixed(1);txt=`${fa(hi.toFixed(1))} − ${fa(lo.toFixed(1))}`;ex='ممیزها را زیر هم قرار بده و تفریق کن.'}
+  if(mode===2){let x=rnd(2,9)/10,y=rnd(2,9);v=+(x*y).toFixed(2);txt=`${fa(x.toFixed(1))} × ${fa(y)}`;ex='ابتدا بدون توجه به ممیز ضرب کن، سپس یک رقم اعشار در جواب قرار بده.'}
+  if(mode===3){let y=rnd(2,9),x=y*rnd(2,9)/10;v=+(x/y).toFixed(2);txt=`${fa(x.toFixed(1))} ÷ ${fa(y)}`;ex='تقسیم عدد اعشاری بر عدد طبیعی را انجام بده.'}
+  let ans=String(v.toFixed(2)).replace(/0+$/,'').replace(/\.$/,'');let wrong=[+(v+0.2).toFixed(2),+(Math.max(0,v-0.3)).toFixed(2),+(v*10).toFixed(2)].map(x=>String(x).replace(/0+$/,'').replace(/\.$/,''));
+  return q(txt+' = ؟',fa(ans),wrong.map(fa),ex)
+ }
+ if(type==='percent'){
+  let mode=rnd(0,2),base,pct,ans,txt,ex;
+  if(mode===0){pct=[10,20,25,50,75][rnd(0,4)];base=rnd(2,20)*4;ans=base*pct/100;txt=`${fa(pct)}٪ از ${fa(base)} چقدر می‌شود؟`;ex='درصد را به کسرِ روی ۱۰۰ تبدیل کن و در مقدار کل ضرب کن.'}
+  if(mode===1){let unit=rnd(2,9),count=rnd(3,8);base=unit*count;ans=unit;txt=`۴ دفتر ${fa(base)} تومان‌اند. قیمت هر دفتر چند تومان است؟`.replace('۴ دفتر',`${fa(count)} دفتر`);ex='برای پیدا کردن قیمت یک واحد، قیمت کل را بر تعداد تقسیم کن.'}
+  if(mode===2){let x=rnd(2,8),y=rnd(2,8);ans=x*y;txt=`اگر نسبت تعداد مدادهای قرمز به آبی ${fa(x)} به ${fa(y)} باشد و قرمزها ${fa(x*3)} تا باشند، آبی‌ها چندتا هستند؟`;ans=y*3;ex='هر دو بخش نسبت در یک عدد یکسان ضرب شده‌اند.'}
+  return q(txt,fa(ans),[fa(ans+2),fa(Math.max(1,ans-2)),fa(ans+5)],ex)
+ }
+ if(type==='geometry'){
+  let mode=rnd(0,4),a=rnd(3,12),b=rnd(3,10),ans,txt,ex;
+  if(mode===0){ans=a*b;txt=`مساحت مستطیلی با طول ${fa(a)} و عرض ${fa(b)} سانتی‌متر؟`;ex='مساحت مستطیل = طول × عرض.'}
+  if(mode===1){ans=2*(a+b);txt=`محیط مستطیلی با طول ${fa(a)} و عرض ${fa(b)} سانتی‌متر؟`;ex='محیط مستطیل = ۲ × (طول + عرض).'}
+  if(mode===2){ans=a*b/2;txt=`مساحت مثلثی با قاعده ${fa(a*2)} و ارتفاع ${fa(b)} سانتی‌متر؟`;ex='مساحت مثلث = (قاعده × ارتفاع) ÷ ۲.'}
+  if(mode===3){ans=180-rnd(25,75)-rnd(25,65);let x=rnd(25,75),y=rnd(25,65);ans=180-x-y;txt=`دو زاویه مثلث ${fa(x)} و ${fa(y)} درجه‌اند. زاویه سوم؟`;ex='مجموع زاویه‌های داخلی مثلث ۱۸۰ درجه است.'}
+  if(mode===4){ans=a*a*b;txt=`حجم مکعب‌مستطیلی با طول ${fa(a)}، عرض ${fa(a)} و ارتفاع ${fa(b)}؟`;ex='حجم مکعب‌مستطیل = طول × عرض × ارتفاع.'}
+  return q(txt,fa(ans),[fa(ans+ a),fa(Math.max(1,ans-2)),fa(ans*2)],ex)
+ }
+ if(type==='numbers'){
+  let mode=rnd(0,3),n=rnd(20,99),ans,txt,ex;
+  if(mode===0){n=[24,36,45,56,72,84,90][rnd(0,6)];let ds=[2,3,5,9,10];ans=ds.filter(d=>n%d===0).join(' و ');txt=`کدام‌یک از عددهای ۲، ۳، ۵، ۹ و ۱۰ مقسوم‌علیه ${fa(n)} هستند؟`;ex='قانون بخش‌پذیری هر عدد را جداگانه بررسی کن.';return q(txt,ans,[String(n%2===0?'۲ و ۵':'۳ و ۹'), '۲ و ۳','۵ و ۱۰'],ex)}
+  if(mode===1){n=[21,29,31,39,41,51,53,57][rnd(0,7)];ans=([21,39,51,57].includes(n)?'مرکب':'اول');txt=`عدد ${fa(n)} اول است یا مرکب؟`;ex='عدد اول دقیقاً دو شمارنده دارد: ۱ و خودش.';return q(txt,ans,['اول','مرکب'].filter(x=>x!==ans).concat(['هیچ‌کدام']),ex)}
+  if(mode===2){n=rnd(145,985);let unit=Math.round(n/10)*10;ans=unit;txt=`عدد ${fa(n)} را به نزدیک‌ترین دهگان تقریب بزن.`;ex='به رقم یکان نگاه کن؛ ۵ یا بیشتر یعنی دهگان را یکی زیاد کن.'}
+  if(mode===3){n=rnd(1250,9850);let unit=Math.round(n/100)*100;ans=unit;txt=`عدد ${fa(n)} را به نزدیک‌ترین صدگان تقریب بزن.`;ex='به رقم دهگان نگاه کن؛ ۵ یا بیشتر یعنی صدگان را یکی زیاد کن.'}
+  return q(txt,fa(ans),[fa(ans+10),fa(Math.max(0,ans-10)),fa(ans+100)],ex)
+ }
+ // patterns and order of operations
+ let mode=rnd(0,3),a=rnd(2,8),b=rnd(2,7),ans,txt,ex;
+ if(mode===0){ans=a*3+b;txt=`قانون الگو «۳ برابر عدد قبل، به‌علاوه ${fa(b)}» است. اگر عدد ${fa(a)} باشد، عدد بعدی؟`;ex='عدد را در ۳ ضرب کن و سپس مقدار ثابت را اضافه کن.'}
+ if(mode===1){ans=(a+b)*2;txt=`حاصل عبارت ${fa(a)} + ${fa(b)} × ۲ چقدر است؟`;ans=a+b*2;ex='اولویت با ضرب است؛ اول ضرب را انجام بده، بعد جمع.'}
+ if(mode===2){ans=a*4-b;txt=`اگر □ × ۴ = ${fa(a*4)} باشد، مقدار □ − ${fa(b)} چند است؟`;ans=a-b;ex='ابتدا مقدار مربع را از رابطه پیدا کن، سپس تفریق را انجام بده.'}
+ if(mode===3){ans=a*5;txt=`الگو با ${fa(a)} شروع می‌شود و هر بار ${fa(a)} تا اضافه می‌شود. عدد پنجم؟`;ex='عدد پنجم یعنی پنج بار مقدار آغازین.'}
+ return q(txt,fa(ans),[fa(ans+2),fa(Math.max(0,ans-2)),fa(ans+5)],ex)
+}
+const gameNames={fractions:'نبرد کسرها',decimals:'عملیات اعشاری',percent:'تناسب و درصد',geometry:'چالش هندسه',numbers:'کارآگاه عددها',patterns:'الگو و عبارت'};
+function openGame(type){if(!gameNames[type])return;gameState={type,round:0,score:0,answered:false,questions:Array.from({length:8},()=>makeQuestion(type))};renderRound()}
+function renderRound(){
+ const s=gameState;if(s.round>=s.questions.length){showDialog('نتیجه بازی',`<div class="playbox"><div class="muted">بازی ${gameNames[s.type]} تمام شد</div><div class="question">${fa(s.score)} از ${fa(s.questions.length*10)} امتیاز</div><p>${s.score>=60?'عملکردت خوب بود. همین سطح رو حفظ کن.':'چند مبحث رو دوباره مرور کن و دوباره امتحان بده.'}</p><button class="primary wide" onclick="openGame('${s.type}')">شروع دوباره</button><button class="soft wide" onclick="closeDialog()">بازگشت به صفحه اصلی</button></div>`);return}
+ const item=s.questions[s.round];
+ showDialog(gameNames[s.type],`<div class="stat"><span>مرحله ${fa(s.round+1)} از ${fa(s.questions.length)}</span><span>امتیاز: ${fa(s.score)}</span></div><div class="playbox"><div class="muted">با دقت حل کن؛ هر پاسخ درست ۱۰ امتیاز</div><div class="question" style="font-size:20px">${item.prompt}</div><div class="choices">${item.opts.map((v,i)=>`<button id="choice${i}" onclick="pickAnswer(${i})">${v}</button>`).join('')}</div><div class="feedback" id="gameFeedback"></div><button id="nextRound" class="primary wide hidden" onclick="nextRound()">سؤال بعدی</button></div>`)
+}
+function pickAnswer(i){let s=gameState;if(s.answered)return;s.answered=true;let item=s.questions[s.round],correct=item.opts[i]===item.answer;if(correct)s.score+=10;document.querySelectorAll('#dialogBody .choices button').forEach((b,j)=>{b.disabled=true;if(item.opts[j]===item.answer)b.style.background='#d3ead5';else if(j===i)b.style.background='#f4dddd'});$('gameFeedback').textContent=(correct?'پاسخ درست بود. ':'پاسخ درست: '+item.answer+' . ')+item.explain;$('nextRound').classList.remove('hidden')}
+function nextRound(){gameState.round++;gameState.answered=false;renderRound()}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDialog()});
+document.addEventListener('contextmenu',e=>e.preventDefault());
+document.addEventListener('copy',e=>e.preventDefault());
+document.addEventListener('cut',e=>e.preventDefault());
+document.addEventListener('selectstart',e=>e.preventDefault());
+document.addEventListener('click',e=>{if(!e.target.closest('.top'))closeMenu()});
+</script></body></html>
+  
